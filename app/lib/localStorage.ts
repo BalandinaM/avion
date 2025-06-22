@@ -1,5 +1,5 @@
 import localforage from "localforage";
-import { type Product } from "./definitions";
+import { type CartStorageItem, Product } from "./definitions";
 
 //настройка хранилища
 localforage.config({
@@ -32,6 +32,10 @@ export const storage = {
   },
 // Удалить элемент из корзины
   async removeProduct(): Promise<void> {
-       await localforage.removeItem('userCart');
+    try {
+      return (await localforage.removeItem('userCart'));
+    } catch (error) {
+      console.error('Ошибка очистки корзины:', error);
+    }
   },
 }
