@@ -1,0 +1,29 @@
+export type User = {
+  id: string;
+  name: string;
+  email: string;
+  password: string;
+};
+
+type Сategories =
+  | "plant"
+  | "pots"
+  | "ceramics"
+  | "tables"
+  | "chairs"
+  | "crockery"
+  | "tableware"
+  | "cutlery";
+
+export type Product = {
+    id: string;
+    category: Сategories; 
+    name: string;
+    description: string;
+    advantages?: string[];
+    sale: number;
+    height?: string;
+    width?: string;
+    depth?: string;
+    image: string;
+}
