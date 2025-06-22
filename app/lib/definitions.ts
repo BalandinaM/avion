@@ -27,3 +27,9 @@ export type Product = {
     depth?: string;
     image: string;
 }
+
+export type CartStorageItem = {
+    id: string;
+    sale: number;
+    quantity: number;
+}
