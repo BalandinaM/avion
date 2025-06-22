@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { manrope } from './ui/fonts';
 
 export const metadata: Metadata = {
   title: "Avion",
@@ -12,7 +13,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={manrope.className}>
       <body>
         {children}
       </body>
