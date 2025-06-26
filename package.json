@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@types/localforage": "^0.0.33",
+    "clsx": "^2.1.1",
     "localforage": "^1.10.0",
     "next": "15.3.3",
     "react": "^19.0.0",

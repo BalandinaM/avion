@@ -16,23 +16,6 @@ export type IconName =  "arrow-down"
     | "user_avatar";
 
 interface IconProps {
-//   name:
-//     | "arrow-down"
-//     | "checkmark"
-//     | "close"
-//     | "delivery"
-//     | "fb_logo"
-//     | "inst_logo"
-//     | "linkedin_logo"
-//     | "pinterest_logo"
-//     | "skype_logo"
-//     | "twitter_logo"
-//     | "menu_mobile"
-//     | "purchase"
-//     | "search"
-//     | "cart"
-//     | "sprout"
-//     | "user_avatar";
   name: IconName;
   className?: string;
   size?: number;
