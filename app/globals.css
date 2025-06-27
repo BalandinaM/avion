@@ -1,3 +1,5 @@
+@import './global-effects.css';
+
 :root {
   --dark-primary: #2a254b;
   --primary: #4e4d93;

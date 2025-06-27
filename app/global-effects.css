@@ -1,0 +1,86 @@
+/* Ссылка с иконкой внутри */
+.link-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--dark-primary);
+  transition: all 0.2s ease;
+}
+
+.link-icon:hover {
+  color: var(--primary);
+}
+
+.link-icon svg {
+  fill: var(--dark-primary);
+  transition: 
+    fill 0.2s ease,
+    transform 0.2s ease; 
+  transform-origin: center; 
+}
+
+.link-icon:hover svg {
+  transform: scale(1.1);
+}
+
+/* Ссылка, которая выглядит как кнопка */
+.link-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background: var(--dark-primary);
+  color: var(--white);
+  border: 1px solid var(--dark-primary);
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.link-button:hover {
+  background: transparent;
+  color: var(--dark-primary);
+}
+
+/* Ссылки в навигационном меню (категории) */
+.nav-category-link {
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.nav-category-link:hover {
+  color: var(--primary);
+}
+
+.nav-category-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--primary);
+  transition: width 0.3s ease;
+}
+
+.nav-category-link:hover::after {
+  width: 100%;
+}
+
+/* Базовая кнопка */
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  background: var(--dark-primary);
+  color: var(--white);
+  border: 1px solid var(--dark-primary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.button:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.button:active {
+  transform: scale(0.98);
+}
