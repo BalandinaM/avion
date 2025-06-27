@@ -1,0 +1,25 @@
+.button {
+  border: none;
+  background-color: transparent;
+  padding: 0.7rem;
+  padding-right: 0;
+  cursor: pointer;
+}
+
+.button svg {
+  fill: var(--dark-primary);
+  transition: 
+    fill 0.2s ease,
+    transform 0.2s ease;
+  transform-origin: center;
+}
+
+.button:hover svg {
+  transform: scale(1.1);
+}
+
+@media (min-width: 992px) {
+  .button {
+    display: none;
+  }
+}

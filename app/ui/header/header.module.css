@@ -1,0 +1,6 @@
+.wrap_topMenu {
+  padding: 1.4rem 1.7rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+}

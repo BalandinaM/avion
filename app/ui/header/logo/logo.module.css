@@ -1,0 +1,22 @@
+.visually_hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(100%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.wrap_logo {
+  margin-right: auto;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: 400;
+  margin-top: 0.5rem;
+}

@@ -1,0 +1,44 @@
+.nav {
+  display: block;
+  position: absolute;
+  z-index: 10;
+  top: 80px;
+  left: 0;
+  width: 100vw;
+  background-color: var(--white);
+  border-top: 1px solid var(--border-dark);
+}
+
+.navHidden {
+  display: none;
+}
+
+.item {
+  padding: 0.7rem;
+  border-bottom: 1px solid var(--border-dark);
+  text-align: center;
+}
+
+/* Медиазапросы (перенесены в конец без изменений логики) */
+@media (min-width: 992px) {
+  .nav {
+    position: relative;
+    top: 0;
+    width: fit-content;
+    border: none;
+    margin-right: 2.5rem;
+  }
+  
+  .navHidden {
+    display: block;
+  }
+
+  .list {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .item {
+    border: none;
+  }
+}
