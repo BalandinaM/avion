@@ -1,3 +1,5 @@
+import { IconName } from "../ui/utils/icon";
+
 const users = [
   {
     id: "j7df",
@@ -58,15 +60,77 @@ const products = [
   },
 ];
 
-const navItems = [
-  "Plant",
-  "Pots",
-  "Ceramics",
-  "Tables",
-  "Chairs",
-  "Crockery",
-  "Tableware",
-  "Cutlery",
+// const navItems = [
+//   "Plant",
+//   "Pots",
+//   "Ceramics",
+//   "Tables",
+//   "Chairs",
+//   "Crockery",
+//   "Tableware",
+//   "Cutlery",
+// ];
+
+export interface itemNavMenu {
+    name: string,
+    href: string,
+}
+
+export interface itemNavMenuWithIcon {
+    name: string,
+    href: string,
+    nameIcon: IconName;
+}
+
+export const CatalogCategories: itemNavMenu[] = [
+    { name: "All products", href: "/catalog" },
+    { name: "Plant pots", href: "/catalog" },
+    { name: "Ceramics", href: "/catalog" },
+    { name: "Tables", href: "/catalog" },
+    { name: "Chairs", href: "/catalog" },
+    { name: "Crockery", href: "/catalog" },
+    { name: "Tableware", href: "/catalog" },
+    { name: "Cutlery", href: "/catalog" },
+  ];
+
+export const ourCompany:itemNavMenu[]  = [
+  {name: "About us", href: "/about"},
+  {name: "Vacancies", href: "/about"},
+  {name: "Contact us", href: "/about"},
+  {name: "Privacy", href: "/about"},
+  {name: "Returns policy", href: "/about"},
+]
+
+export const Menu:itemNavMenu[]  = [
+  {name: "New arrivals", href: "/catalog"},
+  {name: "Best sellers", href: "/catalog"},
+  {name: "Recently viewed", href: "/catalog"},
+  {name: "Popular this week", href: "/catalog"},
+  {name: "All products", href: "/catalog"},
+]
+
+export const Social:itemNavMenuWithIcon[]  = [
+  {name: "Linkedin", href: "/catalog", nameIcon: "linkedin_logo"},
+  {name: "Facebook", href: "/catalog", nameIcon: "fb_logo"},
+  {name: "Instagram", href: "/catalog", nameIcon: "inst_logo"},
+  {name: "Skype", href: "/catalog", nameIcon: "skype_logo"},
+  {name: "Twitter", href: "/catalog", nameIcon: "twitter_logo"},
+  {name: "Pinterest", href: "/catalog", nameIcon: "pinterest_logo"},
+]
+
+export const TopNav: itemNavMenu[] = [
+  { name: "About", href: "/about" },
+  { name: "Contacts", href: "/contacts" },
+  { name: "Blog", href: "/blog" },
 ];
 
-export { users, products, navItems };
+export const UserNav: itemNavMenuWithIcon[] = [
+  {
+    name: "Cart",
+    href: "/profile/cart",
+    nameIcon: "cart",
+  },
+  { name: "Profile", href: "/profile", nameIcon: "user_avatar" },
+];
+
+export { users, products };

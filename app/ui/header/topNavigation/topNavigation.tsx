@@ -1,18 +1,13 @@
 import styles from "./topNavigation.module.css";
 import clsx from "clsx";
 import Link from "next/link";
+import { TopNav } from "../../../lib/placeholder-data";
 
 interface TopNavigationProps {
   isOpenMenu: boolean;
 }
 
 export const TopNavigation = ({ isOpenMenu }: TopNavigationProps) => {
-    const links = [
-    { name: "About", href: "/about" },
-    { name: "Contacts", href: "/contacts" },
-    { name: "Blog", href: "/blog" },
-  ];
-
   return (
     <nav
       className={clsx(
@@ -22,7 +17,7 @@ export const TopNavigation = ({ isOpenMenu }: TopNavigationProps) => {
       id="mobile-menu"
     >
       <ul className={styles.list}>
-        {links.map((link) => (
+        {TopNav.map((link) => (
           <li key={link.name} className={styles.item}>
             <Link href={link.href} className={`${styles.link} nav-category-link`}>
               {link.name}
