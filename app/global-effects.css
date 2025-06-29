@@ -23,6 +23,30 @@
   transform: scale(1.1);
 }
 
+.link-icon--white {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--white);
+  transition: all 0.2s ease;
+}
+
+/* .link-icon--white:hover {
+  color: var(--primary);
+} */
+
+.link-icon--white svg {
+  fill: var(--white);
+  transition: 
+    fill 0.2s ease,
+    transform 0.2s ease; 
+  transform-origin: center; 
+}
+
+.link-icon--white:hover svg {
+  transform: scale(1.1);
+}
+
 /* Ссылка, которая выглядит как кнопка */
 .link-button {
   display: inline-block;
@@ -62,6 +86,30 @@
 }
 
 .nav-category-link:hover::after {
+  width: 100%;
+}
+
+.footer-nav {
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.footer-nav:hover {
+  color: var(--light-grey);
+}
+
+.footer-nav::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--white);
+  transition: width 0.3s ease;
+}
+
+.footer-nav:hover::after {
   width: 100%;
 }
 

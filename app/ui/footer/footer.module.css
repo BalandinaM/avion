@@ -1,0 +1,52 @@
+.footer {
+    background-color: var(--dark-primary);
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--white);
+    padding: 3rem 1.7rem;
+    padding-bottom: 0;
+}
+
+.wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.contactsTitle {
+    font-weight: 400;
+    font-size: 2.6rem;
+    line-height: 1.4rem;
+    margin-bottom: 1.5rem;
+}
+
+.hiddenMobile {
+    display: none;
+}
+
+.copyright {
+    border-top: 1px solid var(--primary);
+    text-align: center;
+}
+
+.copyright p {
+    padding: 20px;
+}
+
+@media (min-width: 992px) {
+  .wrap {
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: none;
+  }
+
+  .hiddenMobile {
+    display: flex;
+  }
+
+  .copyright {
+    text-align: left;
+  }
+}

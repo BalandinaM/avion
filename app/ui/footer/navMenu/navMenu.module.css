@@ -1,0 +1,12 @@
+.title {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+

@@ -1,0 +1,12 @@
+.title {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.list {
+    display: grid;
+    grid-template-columns: repeat(3, min-content);
+    grid-template-rows: auto;
+    gap: 1.7rem;
+}
