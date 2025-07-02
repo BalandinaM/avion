@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { type itemNavMenu } from "./../../../lib/placeholder-data";
-import { Icon } from "../../utils/icon";
 import styles from "./navMenu.module.css";
+import { inter } from "../../fonts"; 
 
 interface navMenuProps {
   title: string;
@@ -11,7 +11,7 @@ interface navMenuProps {
 export const NavMenu = ({ title, list }: navMenuProps) => {
   return (
     <nav>
-      <h3 className={styles.title}>{title}</h3>
+      <h3 className={`${inter.className} ${styles.title}`}>{title}</h3>
       <ul className={styles.list}>
         {list.map((item) => (
           <li key={item.name}>
