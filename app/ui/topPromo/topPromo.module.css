@@ -1,0 +1,49 @@
+.wrap_image {
+	position: relative;
+	width: 100%;
+	overflow: hidden;
+}
+
+.desktop_image,
+.mobile_image {
+	width: 100%;
+	height: auto;
+	object-fit: cover;
+	display: block;
+}
+
+.desktop_image {
+	display: none;
+}
+
+.mobile_image {
+	display: block;
+}
+
+@media (min-width: 768px) {
+	.topPromo_container {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		grid-template-areas: "image slogan";
+	}
+
+	.wrap_image {
+		grid-area: image;
+		align-self: center;
+	}
+
+	.desktop_image {
+		display: block;
+	}
+
+	.mobile_image {
+		display: none;
+	}
+}
+
+@media (min-width: 1440px) {
+	.topPromo_container {
+		display: block;
+		position: relative;
+	}
+}

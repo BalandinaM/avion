@@ -1,0 +1,44 @@
+.lowerPromo_container {
+	padding: 32px 24px;
+	display: grid;
+	grid-template-rows: fit-content, 1fr;
+	row-gap: 24px;
+}
+
+.wrap_image {
+	position: relative;
+	width: 100%;
+	overflow: hidden;
+}
+
+.desktop_image,
+.mobile_image {
+	width: 100%;
+	height: auto;
+	object-fit: cover;
+	display: block;
+}
+
+.desktop_image {
+	display: none;
+}
+
+.mobile_image {
+	display: block;
+}
+
+@media (min-width: 768px) {
+	.lowerPromo_container {
+		grid-template-rows: none;
+		grid-template-columns: repeat(2, 1fr);
+		column-gap: 16px;
+	}
+
+	.desktop_image {
+		display: block;
+	}
+
+	.mobile_image {
+		display: none;
+	}
+}
