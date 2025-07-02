@@ -17,7 +17,7 @@ body {
 
 body {
   font-size: 14px;
-  line-height: 150%;
+  line-height: normal;
   font-weight: 400;
   color: var(--dark-primary);
   background: var(--white);

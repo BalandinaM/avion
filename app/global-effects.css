@@ -13,10 +13,10 @@
 
 .link-icon svg {
   fill: var(--dark-primary);
-  transition: 
+  transition:
     fill 0.2s ease,
-    transform 0.2s ease; 
-  transform-origin: center; 
+    transform 0.2s ease;
+  transform-origin: center;
 }
 
 .link-icon:hover svg {
@@ -37,10 +37,10 @@
 
 .link-icon--white svg {
   fill: var(--white);
-  transition: 
+  transition:
     fill 0.2s ease,
-    transform 0.2s ease; 
-  transform-origin: center; 
+    transform 0.2s ease;
+  transform-origin: center;
 }
 
 .link-icon--white:hover svg {
@@ -49,19 +49,55 @@
 
 /* Ссылка, которая выглядит как кнопка */
 .link-button {
-  display: inline-block;
+  display: block;
   padding: 12px 24px;
+	margin: 0 auto;
+	width: fit-content;
   background: var(--dark-primary);
   color: var(--white);
   border: 1px solid var(--dark-primary);
   text-align: center;
-  text-decoration: none;
   transition: all 0.2s ease;
 }
 
 .link-button:hover {
   background: transparent;
   color: var(--dark-primary);
+}
+
+.link-button--light {
+	display: block;
+	margin: 0 auto;
+	width: fit-content;
+  /* display: inline-block; */
+  /* width: 100%; */
+  padding: 1rem 2rem;
+  background: var(--light-grey);
+  color: var(--dark-primary);
+  border: 1px solid var(--light-grey);
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.link-button--light:hover {
+  color: var(--light-grey);
+  background: var(--dark-primary);
+}
+
+.link-button--dark {
+  display: block;
+	margin: 0 auto;
+	width: fit-content;
+  padding: 1rem 2rem;
+  background: var(--primary);
+  color: var(--light-grey);
+  border: 1px solid var(--primary);
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.link-button--dark:hover {
+	border: 2px solid var(--light-grey);
 }
 
 /* Ссылки в навигационном меню (категории) */
