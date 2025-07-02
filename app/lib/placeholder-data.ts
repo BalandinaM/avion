@@ -133,4 +133,55 @@ export const UserNav: itemNavMenuWithIcon[] = [
   { name: "Profile", href: "/profile", nameIcon: "user_avatar" },
 ];
 
+export interface PromoBlock {
+    title: string,
+    text: string,
+    href: string,
+    theme?: "light" | "dark",
+}
+
+export const TopPromoBlock: PromoBlock = {
+  title: "Luxury homeware for people who love timeless design quality",
+  text: "With our new collection, view over 400 bespoke pieces from homeware through to furniture today",
+  href: "/catalog",
+  theme: "light",
+};
+
+export const LowerPromoBlock: PromoBlock = {
+  title: "It started with a small idea",
+  text: "A global brand with local beginnings, our story begain in a small studio in South London in early 2014",
+  href: "/catalog",
+  theme: "dark",
+};
+
+export interface Advantage {
+	title: string,
+	text: string,
+	nameIcon: IconName,
+}
+
+export const AdvantagesList: Advantage[] = [
+	{
+		title: "Next day as standard",
+		text: "Order before 3pm and get your order the next day as standard",
+		nameIcon: "delivery"
+	},
+	{
+		title: "Made by true artisans",
+		text: "Handmade crafted goods made with real passion and craftmanship",
+		nameIcon: "checkmark",
+	},
+	{
+		title: "Unbeatable prices",
+		text: "For our materials and quality you won’t find better prices anywhere",
+		nameIcon: "purchase"
+	},
+	{
+		title: "Recycled packaging",
+		text: "We use 100% recycled to ensure our footprint is more manageable",
+		nameIcon: "sprout",
+	},
+]
+
+
 export { users, products };
