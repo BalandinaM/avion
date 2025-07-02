@@ -13,8 +13,10 @@ export default function Home() {
       <Header />
       <main className={styles.main}>
         <TopPromo />
-				<Advantages />
-				<LowerPromo />
+				<div className={styles.wrap}>
+					<Advantages />
+					<LowerPromo />
+				</div>
       </main>
       <Footer />
     </>
