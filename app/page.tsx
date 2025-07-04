@@ -6,6 +6,8 @@ import styles from "./page.module.css";
 import { TopPromo } from "./ui/topPromo/topPromo";
 import { Advantages } from "./ui/advantagesList/advantagesList";
 import { LowerPromo } from "./ui/downPromo/lowerPromo";
+import { ProductsList } from "./ui/productsList/productsList";
+import { productsArray } from "./lib/placeholder-data";
 
 export default function Home() {
   return (
@@ -15,6 +17,7 @@ export default function Home() {
         <TopPromo />
 				<div className={styles.wrap}>
 					<Advantages />
+					<ProductsList products={productsArray}/>
 					<LowerPromo />
 				</div>
       </main>
