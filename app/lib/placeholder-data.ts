@@ -173,7 +173,7 @@ export const AdvantagesList: Advantage[] = [
 	},
 	{
 		title: "Unbeatable prices",
-		text: "For our materials and quality you won’t find better prices anywhere",
+		text: "For our materials and quality you won’t find better prices",
 		nameIcon: "purchase"
 	},
 	{

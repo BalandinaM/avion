@@ -3,8 +3,8 @@
 :root {
   --dark-primary: #2a254b;
   --primary: #4e4d93;
-  --light-grey: #f9f9f9;
-  --border-grey: #ebe8f4;
+  --light-grey: #f8f5f5;
+  --border-grey: #d4d0e1;
   --white: #ffffff;
   --border-dark: #cac6da;
 }
@@ -63,7 +63,7 @@ h3 {
 
 /* Десктоп (1440px и больше) */
 @media (min-width: 1440px) {
- 
+
 }
 
 * {
