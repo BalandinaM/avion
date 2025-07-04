@@ -17,7 +17,7 @@ type Сategories =
 
 export type Product = {
     id: string;
-    category: Сategories; 
+    category: Сategories;
     name: string;
     description: string;
     advantages?: string[];
@@ -25,7 +25,8 @@ export type Product = {
     height?: string;
     width?: string;
     depth?: string;
-    image: string;
+    imageMobile: string;
+		imageDesktop: string;
 }
 
 export type CartStorageItem = {

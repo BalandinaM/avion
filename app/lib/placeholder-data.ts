@@ -1,6 +1,7 @@
 import { IconName } from "../ui/utils/icon";
+import { type Product } from "./definitions";
 
-const users = [
+export const users = [
   {
     id: "j7df",
     name: "Alex",
@@ -9,7 +10,7 @@ const users = [
   },
 ];
 
-const products = [
+export const productsArray: Product[] = [
   {
     id: "87fd",
     category: "pots",
@@ -20,7 +21,8 @@ const products = [
     height: "110cm",
     width: "75cm",
     depth: "50cm",
-    image: '',
+    imageMobile: "/product/product_1_mobile.png",
+		imageDesktop: "/product/product_1_desktop.png",
   },
   {
     id: "pkd5d",
@@ -32,7 +34,8 @@ const products = [
     height: "110cm",
     width: "75cm",
     depth: "50cm",
-    image: '',
+    imageMobile: "/product/product_2_mobile.png",
+		imageDesktop: "/product/product_2_desktop.png",
   },
    {
     id: "ee785d",
@@ -44,7 +47,8 @@ const products = [
     height: "110cm",
     width: "75cm",
     depth: "50cm",
-    image: '',
+    imageMobile: "/product/product_3_mobile.png",
+		imageDesktop: "/product/product_3_desktop.png",
   },
   {
     id: "e87ds",
@@ -56,7 +60,8 @@ const products = [
     height: "110cm",
     width: "75cm",
     depth: "50cm",
-    image: '',
+    imageMobile: "/product/product_4_mobile.png",
+		imageDesktop: "/product/product_4_desktop.png",
   },
 ];
 
@@ -184,4 +189,4 @@ export const AdvantagesList: Advantage[] = [
 ]
 
 
-export { users, products };
+
