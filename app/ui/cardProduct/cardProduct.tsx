@@ -3,16 +3,16 @@ import { type  Product } from "./../../lib/definitions"
 
 type CardProductProps = Pick<
 	Product,
-	"id" | "name" | "sale" | "imageMobile" | "imageDesktop"
+	"id" | "name" | "sale" | "image"
 >
 
-export const CardProduct = ({id,imageMobile, imageDesktop, name, sale}: CardProductProps) => {
+export const CardProduct = ({id, image, name, sale}: CardProductProps) => {
 	return (
 		<li key={id} id={id}>
 			{/* mobile */}
-			<Image src={imageMobile} alt={name} width={163} height={201}></Image>
+			<Image src={image.mobile.url} alt={name} width={image.mobile.width} height={image.mobile.height}></Image>
 			{/* desktop */}
-			<Image src={imageDesktop} alt={name} width={305} height={375}></Image>
+			<Image src={image.desktop.url} alt={name} width={image.desktop.width} height={image.desktop.height}></Image>
 			<h4>{name}</h4>
 			<p>{sale}€</p>
 		</li>

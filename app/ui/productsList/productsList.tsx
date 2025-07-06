@@ -14,8 +14,7 @@ export const ProductsList = ({products}: ProductsListProps) => {
 					<CardProduct
 						id={item.id}
 						key={item.id}
-						imageMobile={item.imageMobile}
-						imageDesktop={item.imageDesktop}
+						image={item.image}
 						name={item.name}
 						sale={item.sale}
 					/>
