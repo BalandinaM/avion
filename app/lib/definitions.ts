@@ -25,8 +25,18 @@ export type Product = {
     height?: string;
     width?: string;
     depth?: string;
-    imageMobile: string;
-		imageDesktop: string;
+		image: {
+			mobile: {
+				url: string,
+				width: number,
+				height: number,
+			},
+			desktop: {
+				url: string,
+				width: number,
+				height: number,
+			}
+		}
 }
 
 export type CartStorageItem = {

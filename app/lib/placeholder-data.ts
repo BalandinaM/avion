@@ -21,8 +21,18 @@ export const productsArray: Product[] = [
     height: "110cm",
     width: "75cm",
     depth: "50cm",
-    imageMobile: "/product/product_1_mobile.png",
-		imageDesktop: "/product/product_1_desktop.png",
+    image: {
+      mobile: {
+        url: "/product/product_1_mobile.png",
+       	width: 163,
+        height: 201
+      },
+      desktop: {
+        url: "/product/product_1_desktop.png",
+        width: 305,
+        height: 375
+      }
+    }
   },
   {
     id: "pkd5d",
@@ -34,10 +44,20 @@ export const productsArray: Product[] = [
     height: "110cm",
     width: "75cm",
     depth: "50cm",
-    imageMobile: "/product/product_2_mobile.png",
-		imageDesktop: "/product/product_2_desktop.png",
+    image: {
+      mobile: {
+        url: "/product/product_2_mobile.png",
+        width: 163,
+        height: 201
+      },
+      desktop: {
+        url: "/product/product_2_desktop.png",
+        width: 305,
+        height: 375
+      }
+    }
   },
-   {
+  {
     id: "ee785d",
     category: "ceramics",
     name: "The Silky Vase",
@@ -47,8 +67,18 @@ export const productsArray: Product[] = [
     height: "110cm",
     width: "75cm",
     depth: "50cm",
-    imageMobile: "/product/product_3_mobile.png",
-		imageDesktop: "/product/product_3_desktop.png",
+    image: {
+      mobile: {
+        url: "/product/product_3_mobile.png",
+        width: 163,
+        height: 201
+      },
+      desktop: {
+        url: "/product/product_3_desktop.png",
+        width: 305,
+        height: 375
+      }
+    }
   },
   {
     id: "e87ds",
@@ -60,9 +90,19 @@ export const productsArray: Product[] = [
     height: "110cm",
     width: "75cm",
     depth: "50cm",
-    imageMobile: "/product/product_4_mobile.png",
-		imageDesktop: "/product/product_4_desktop.png",
-  },
+    image: {
+      mobile: {
+        url: "/product/product_4_mobile.png",
+        width: 163,
+        height: 201
+      },
+      desktop: {
+        url: "/product/product_4_desktop.png",
+        width: 305,
+        height: 375
+      }
+    }
+  }
 ];
 
 // const navItems = [
