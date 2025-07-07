@@ -1,0 +1,36 @@
+.item {
+	font-size: 1rem;
+	width: 163px;
+	height: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.mobile_image {
+	display: block;
+}
+
+.desktop_image {
+	display: none;
+}
+
+.title {
+	font-weight: 400;
+	margin-bottom: 8px;
+}
+
+@media (min-width: 992px) {
+	.item {
+		font-size: 1.6rem;
+		width: 305px;
+	}
+
+	.mobile_image {
+		display: none;
+	}
+
+	.desktop_image {
+		display: block;
+	}
+}
