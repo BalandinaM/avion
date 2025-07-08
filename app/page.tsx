@@ -8,6 +8,7 @@ import { Advantages } from "./ui/advantagesList/advantagesList";
 import { LowerPromo } from "./ui/downPromo/lowerPromo";
 import { ProductsList } from "./ui/productsList/productsList";
 import { productsArray } from "./lib/placeholder-data";
+import { SubscribeForm } from "./ui/subscribeForm/subscribeForm";
 
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
 					<ProductsList products={productsArray}/>
 					<LowerPromo />
 				</div>
+				<SubscribeForm />
       </main>
       <Footer />
     </>

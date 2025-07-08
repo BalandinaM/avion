@@ -15,7 +15,8 @@
 .promo--lower {
 	display: flex;
 	flex-direction: column;
-	padding: clamp(32px, 5vw, 64px);
+	height: 100%;
+	padding: clamp(20px, 2vw, 32px) clamp(32px, 5vw, 64px);
 }
 
 .promo--lower > :last-child {

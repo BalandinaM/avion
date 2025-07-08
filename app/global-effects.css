@@ -158,6 +158,7 @@
   border: 1px solid var(--dark-primary);
   cursor: pointer;
   transition: all 0.2s ease;
+	white-space: nowrap;
 }
 
 .button:hover {

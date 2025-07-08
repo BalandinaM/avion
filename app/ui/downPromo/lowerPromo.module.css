@@ -32,6 +32,7 @@
 		grid-template-rows: none;
 		grid-template-columns: repeat(2, 1fr);
 		column-gap: 16px;
+		align-items: center;
 	}
 
 	.desktop_image {

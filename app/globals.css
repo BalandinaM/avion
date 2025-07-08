@@ -21,9 +21,10 @@ body {
   font-weight: 400;
   color: var(--dark-primary);
   background: var(--white);
+	min-width: 390px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  height: 100vh;
+  /* height: 100vh; */
   display: flex;
   flex-direction: column;
 }
@@ -71,6 +72,10 @@ h3 {
   padding: 0;
   margin: 0;
 }
+
+/* * {
+  outline: 1px solid red;
+} */
 
 a {
   color: inherit;
