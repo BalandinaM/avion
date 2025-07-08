@@ -1,0 +1,39 @@
+.container {
+	margin: 0 auto;
+	padding: 38px 24px;
+}
+
+.title {
+	font-size: 1.4rem;
+	font-weight: 400;
+	text-align: center;
+	margin-bottom: 16px;
+}
+
+.text {
+	margin-bottom: 64px;
+	text-align: center;
+}
+
+.form {
+	margin: 0 auto;
+	width: fit-content;
+	background: var(--light-grey);
+	display: flex;
+	align-items: stretch;
+	justify-content: flex-start;
+}
+
+.input {
+	/* width: clamp(224px, 15vw, 354px); */
+	background: var(--light-grey);
+	border: 1px solid transparent;
+  padding: 16px 16px;
+}
+
+
+@media (min-width: 768px) {
+	.input {
+		width: 354px;
+	}
+}
